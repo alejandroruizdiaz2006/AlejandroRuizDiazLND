@@ -1,0 +1,39 @@
+body {
+  background-color: #f4fbf4;
+  color: #1a3a1f;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 16px;
+}
+
+h1, h2, h3, h4 {
+  color: #c93030;
+}
+
+.verde {
+  color: green;
+}
+
+.rojo {
+  color: red;
+}
+
+table {
+  border-collapse: collapse;
+  width: 100%;
+  margin-bottom: 20px;
+}
+
+th, td {
+  border: 1px solid #1a3a1f;
+  padding: 8px;
+  text-align: left;
+}
+
+button {
+  background-color: #d13636;
+  color: white;
+  padding: 12px 20px;
+  border: none;
+  font-size: 16px;
+  cursor: pointer;
+}
